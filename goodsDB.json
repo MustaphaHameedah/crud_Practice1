@@ -1,0 +1,10 @@
+[
+  {
+    "storeName": "Meedah Global Store",
+    "goods": "Perfumes",
+    "unitPrice": 5000,
+    "quantity": 20,
+    "totalPrice": 100000,
+    "isAvailable": true
+  }
+]
